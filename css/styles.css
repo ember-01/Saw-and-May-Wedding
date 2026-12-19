@@ -654,26 +654,20 @@ a {
 
 .monogram-crest {
   position: relative;
-  width: 104px;
-  height: 104px;
-  margin: 2px auto 14px;
+  width: 116px;
+  height: 116px;
+  margin: 2px auto 12px;
   display: grid;
   place-items: center;
-  color: var(--gold-rich);
 }
 
-.crest-wreath {
+.monogram-crest-img {
   width: 100%;
   height: 100%;
-}
-
-.crest-letters {
-  position: absolute;
-  font-family: var(--font-serif-accent);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--gold-dark);
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+  filter: drop-shadow(0 6px 14px rgba(110, 80, 26, 0.22));
 }
 
 .hero-subtitle {
