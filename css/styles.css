@@ -139,7 +139,7 @@ a {
   display: none !important;
 }
 
-/* Ambient Shimmer Canvas */
+/* Ambient Gold Glitter Canvas */
 #shimmer-canvas {
   position: fixed;
   inset: 0;
@@ -458,12 +458,14 @@ a {
   background:
     var(--paper-grain),
     linear-gradient(175deg, #fdfbf6 0%, #f8f0e1 55%, #f3e8d3 100%);
-  border: 1px solid rgba(212, 192, 152, 0.85);
+  border: 1px solid rgba(202, 174, 122, 0.9);
   border-radius: 10px;
   box-shadow:
+    inset 1px 1px 0 rgba(255, 254, 250, 0.95),
+    inset -1px -1px 0 rgba(182, 148, 88, 0.28),
     0 28px 68px rgba(74, 52, 22, 0.26),
     0 8px 22px rgba(74, 52, 22, 0.12);
-  padding: 36px 22px 54px;
+  padding: 38px 25px 56px;
   overflow: hidden;
 }
 
@@ -471,18 +473,83 @@ a {
 .invitation-sheet::before {
   content: "";
   position: absolute;
-  inset: 11px;
-  border-radius: 4px;
-  border: 2px solid #efe4cf;
+  inset: 7px;
+  border-radius: 6px;
+  border: 2.5px solid #efe3cc;
   box-shadow:
-    -1px -1px 0 rgba(255, 255, 255, 0.92),
-    1px 1px 3px rgba(128, 100, 58, 0.22),
-    inset 2px 2px 4px rgba(136, 106, 62, 0.18),
-    inset -2px -2px 4px rgba(255, 255, 255, 0.9),
-    inset 0 0 0 6px #f7efe0,
-    inset 0 0 0 7px rgba(191, 158, 92, 0.45);
+    -1px -1px 0 rgba(255, 255, 255, 0.96),
+    1.5px 2px 4px rgba(102, 74, 34, 0.24),
+    0 0 0 1px rgba(210, 186, 142, 0.42),
+    inset 1.5px 1.5px 2.5px rgba(114, 82, 36, 0.24),
+    inset -1.5px -1.5px 2.5px rgba(255, 255, 255, 0.95),
+    inset 0 0 0 4.5px #f7efe0,
+    inset 0 0 0 5.5px rgba(184, 142, 62, 0.62);
   pointer-events: none;
   z-index: 2;
+}
+
+.invitation-sheet::after {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border-radius: 4px;
+  border: 1.5px solid #ebd9b4;
+  box-shadow:
+    -1px -1px 0 rgba(255, 254, 250, 0.96),
+    1.5px 1.5px 3px rgba(108, 78, 34, 0.22),
+    inset 1px 1px 1.5px rgba(120, 88, 40, 0.22),
+    inset -1px -1px 1.5px rgba(255, 255, 255, 0.94),
+    inset 0 0 0 2px #faf3e5,
+    inset 0 0 0 3px rgba(188, 146, 62, 0.68),
+    inset 0 0 14px rgba(122, 90, 40, 0.08);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.sheet-molding-frame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+  filter: drop-shadow(0.5px 1px 1px rgba(108, 78, 34, 0.16));
+}
+
+.molding-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.molding-corner {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  display: block;
+}
+
+.molding-corner--tl {
+  top: 12px;
+  left: 12px;
+}
+
+.molding-corner--tr {
+  top: 12px;
+  right: 12px;
+  transform: scaleX(-1);
+}
+
+.molding-corner--bl {
+  bottom: 12px;
+  left: 12px;
+  transform: scaleY(-1);
+}
+
+.molding-corner--br {
+  bottom: 12px;
+  right: 12px;
+  transform: scale(-1, -1);
 }
 
 .sheet-floral-top {
@@ -1217,7 +1284,7 @@ a {
   }
 
   .invitation-sheet {
-    padding: 44px 32px 60px;
+    padding: 46px 34px 62px;
   }
 }
 
