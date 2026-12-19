@@ -328,13 +328,13 @@ a {
   position: absolute;
   left: 16%;
   right: 16%;
-  top: 7%;
-  height: 42%;
+  top: 6%;
+  height: 50%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1px;
+  gap: 5px;
   font-family: var(--font-calligraphy);
   font-weight: 700;
   color: var(--gold-dark);
@@ -344,11 +344,13 @@ a {
 }
 
 .envelope-couple-line {
+  margin-top: 5px;
   font-size: clamp(14px, 4.1vw, 17.5px);
   line-height: 1.4;
 }
 
 .envelope-couple-conj {
+  margin: 3px 0 3px;
   font-size: clamp(11.5px, 3.3vw, 13.5px);
   line-height: 1.2;
   color: var(--gold-rich);
@@ -616,8 +618,8 @@ a {
 }
 
 .couple-names {
-  margin: 6px 0 18px;
-  padding: 6px 4px;
+  margin: 17px 0 5px;
+  padding: 5px 5px;
   font-family: var(--font-calligraphy);
   font-weight: 700;
   line-height: 1.75;
@@ -630,11 +632,12 @@ a {
 
 .couple-name-line {
   font-size: clamp(25px, 5vw, 30px);
-  padding: 2px 4px;
+  padding: 4px 2px;
   text-shadow: 0 1px 0 rgba(255, 252, 244, 0.9), 0 4px 14px rgba(180, 138, 52, 0.14);
 }
 
 .couple-conjunction {
+  margin-bottom: 5px;
   font-size: clamp(15px, 4vw, 20px);
   color: var(--gold-rich);
   line-height: 1.6;
@@ -656,7 +659,8 @@ a {
 .date-en-only {
   margin: 0;
   font-family: var(--font-serif-accent);
-  font-size: 14px;
+  font-size: 16px;
+  font-weight: 400;
   letter-spacing: 0.16em;
   color: var(--gold-dark);
 }
@@ -719,17 +723,17 @@ a {
 }
 
 .wording-couple-name {
-  margin-top: 10px !important;
+  margin-top: 18px !important;
   padding: 4px 0;
   font-family: var(--font-calligraphy);
   font-size: clamp(20px, 5vw, 25px);
   font-weight: 700;
-  line-height: 1.75;
+  line-height: 1.5;
   color: var(--gold-dark);
 }
 
 .bride-degree {
-  margin-top: 2px !important;
+  /* margin-top: 2px !important; */
   font-family: var(--font-serif-accent);
   font-size: 13px;
   letter-spacing: 0.06em;
@@ -770,7 +774,8 @@ a {
 }
 
 .invitation-message {
-  margin: 0;
+  /* margin: 0; */
+  margin-top: 15px !important;
   font-size: 14.8px;
   line-height: 2;
   color: var(--ink-primary);
